@@ -1,0 +1,114 @@
+! name: test links
+! description: Boosts tier-1 news, investigative outlets, and primary-source regulators / court dockets. Discards directory scrapers, social-media profiles, and generic glossaries. 
+! public: true
+! author: dm
+
+# ==== DISCARD: company-directory scrapers ====
+$discard,site=zoominfo.com
+$discard,site=tracxn.com
+$discard,site=recordowl.com
+$discard,site=sgpbusiness.com
+$discard,site=sgpgrid.com
+$discard,site=soopage.com
+$discard,site=bdir.in
+$discard,site=credencedata.com
+$discard,site=ltddir.com
+$discard,site=opencorporates.com
+$discard,site=dnb.com
+$discard,site=pitchbook.com
+$discard,site=crunchbase.com
+$discard,site=rocketreach.co
+$discard,site=signalhire.com
+$discard,site=apollo.io
+$discard,site=6sense.com
+$discard,site=marketscreener.com
+$discard,site=bdir.sg
+
+# ==== DISCARD: social profile pages (low evidentiary value for KYC) ====
+$discard,site=linkedin.com
+$discard,site=facebook.com
+$discard,site=instagram.com
+$discard,site=tiktok.com
+$discard,site=pinterest.com
+$discard,site=x.com
+$discard,site=twitter.com
+$discard,site=reddit.com
+
+# ==== DISCARD: generic glossary / definition pages ====
+$discard,site=investopedia.com
+$discard,site=findlaw.com
+
+# ==== BOOST: tier-1 news wires and papers (NO political-axis penalty) ====
+$boost=5,site=reuters.com
+$boost=5,site=apnews.com
+$boost=5,site=afp.com
+$boost=5,site=bbc.com
+$boost=5,site=bbc.co.uk
+$boost=5,site=ft.com
+$boost=5,site=wsj.com
+$boost=5,site=bloomberg.com
+$boost=5,site=nytimes.com
+$boost=5,site=washingtonpost.com
+$boost=5,site=theguardian.com
+$boost=4,site=cnn.com
+$boost=4,site=nbcnews.com
+$boost=4,site=cbsnews.com
+$boost=4,site=abcnews.go.com
+$boost=4,site=npr.org
+$boost=4,site=aljazeera.com
+$boost=4,site=economist.com
+$boost=4,site=politico.com
+$boost=4,site=time.com
+
+# ==== BOOST: investigative / financial-crime journalism ====
+$boost=8,site=icij.org
+$boost=8,site=offshoreleaks.icij.org
+$boost=8,site=occrp.org
+$boost=6,site=propublica.org
+$boost=6,site=bellingcat.com
+$boost=6,site=globalinvestigationsreview.com
+$boost=5,site=complianceweek.com
+$boost=5,site=fcpablog.com
+$boost=5,site=corruption-tracker.org
+
+# ==== BOOST: primary-source regulators / enforcement (US) ====
+$boost=8,site=sec.gov
+$boost=8,site=justice.gov
+$boost=8,site=home.treasury.gov
+$boost=8,site=treasury.gov
+$boost=8,site=fincen.gov
+$boost=7,site=ofac.treasury.gov
+$boost=7,site=cftc.gov
+$boost=6,site=federalreserve.gov
+$boost=6,site=fbi.gov
+
+# ==== BOOST: primary-source regulators / enforcement (international) ====
+$boost=7,site=fca.org.uk
+$boost=7,site=bafin.de
+$boost=7,site=mas.gov.sg
+$boost=7,site=hkma.gov.hk
+$boost=7,site=sfc.hk
+$boost=6,site=un.org
+$boost=6,site=fatf-gafi.org
+$boost=6,site=interpol.int
+
+# ==== BOOST: US-state regulators & court dockets (primary sources) ====
+$boost=6,site=dfpi.ca.gov
+$boost=6,site=dfs.ny.gov
+$boost=6,site=dfr.vermont.gov
+$boost=6,site=stretto.com
+$boost=6,site=kccllc.net
+$boost=6,site=pacermonitor.com
+$boost=6,site=courthousenews.com
+$boost=5,site=law360.com
+
+# ==== BOOST: APAC regional press (input set skews SG/HK/CN/KR) ====
+$boost=6,site=straitstimes.com
+$boost=6,site=channelnewsasia.com
+$boost=6,site=scmp.com
+$boost=5,site=nknews.org
+$boost=5,site=todayonline.com
+$boost=5,site=taipeitimes.com
+$boost=5,site=japantimes.co.jp
+$boost=5,site=kyodonews.net
+$boost=5,site=thestandard.com.hk
