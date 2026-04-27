@@ -1,6 +1,6 @@
 ! name: test links
 ! description: Boosts tier-1 news, investigative outlets, and primary-source regulators / court dockets. Discards directory scrapers, social-media profiles, and generic glossaries. 
-! public: true
+! public: false
 ! author: dm
 
 # ==== DISCARD: company-directory scrapers ====
