@@ -3,26 +3,30 @@
 ! public: false
 ! author: dm
 
-# ==== DISCARD: company-directory scrapers ====
+! --- BOOSTS: High-Signal Corporate Registries ---
+! (Useful for establishing entity baseline, officers, and UBOs)
+$boost,site=opencorporates.com,strength=6
+$boost,site=dnb.com,strength=5
+$boost,site=pitchbook.com,strength=5
+
+! --- DOWNRANKS: Noisy but Potentially Useful Directories ---
+! (Pushes them below news/regulators, but keeps them if nothing better exists)
+$downrank,site=crunchbase.com,strength=5
+$downrank,site=tracxn.com,strength=5
+
+! --- DISCARDS: Low-Value Lead Gen, Glossaries & Social Media ---
 $discard,site=zoominfo.com
-$discard,site=tracxn.com
 $discard,site=recordowl.com
 $discard,site=sgpbusiness.com
-$discard,site=sgpgrid.com
-$discard,site=soopage.com
-$discard,site=bdir.in
-$discard,site=credencedata.com
-$discard,site=ltddir.com
-$discard,site=opencorporates.com
-$discard,site=dnb.com
-$discard,site=pitchbook.com
-$discard,site=crunchbase.com
-$discard,site=rocketreach.co
-$discard,site=signalhire.com
-$discard,site=apollo.io
-$discard,site=6sense.com
-$discard,site=marketscreener.com
-$discard,site=bdir.sg
+$discard,site=linkedin.com
+$discard,site=facebook.com
+$discard,site=twitter.com
+$discard,site=x.com
+$discard,site=instagram.com
+$discard,site=tiktok.com
+$discard,site=youtube.com
+$discard,site=investopedia.com
+$discard,site=findlaw.com
 
 # ==== DISCARD: social profile pages (low evidentiary value for KYC) ====
 $discard,site=linkedin.com
